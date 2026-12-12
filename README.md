@@ -74,43 +74,51 @@ Defined in `src/scout/state.py` as a `TypedDict`. Fields marked **(+)** use an `
 ## Setup
 
 ```bash
-git clone <your-repo-url> && cd talent-scout
-python -m venv .venv && source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install -e ".[dev,ui]"                               # or: pip install -r requirements.txt
-cp .env.example .env                                     # then fill in the keys
+git clone https://github.com/kartikeysingh61234-art/talent-scout.git
+cd talent-scout
+python -m venv .venv
+.venv\Scripts\activate            # Windows PowerShell. macOS/Linux: source .venv/bin/activate
+pip install -e .                  # installs the package and its dependencies
+copy .env.example .env            # Windows. macOS/Linux: cp .env.example .env  (then fill in the keys)
 ```
 
-You need two keys: a **CleanJobData** API key (free 14-day trial, no card: [cleanjobdata.com/signup](https://cleanjobdata.com/signup);
-up to 300 requests/day and 20 jobs per request on the trial) and an API key for **one** LLM provider.
-To use Adzuna instead, set `JOBS_PROVIDER=adzuna` and its two keys (note: Adzuna asks for a billing card to activate full access).
+If `pip install -e .` does not pull in everything (for example `pytest` or `streamlit`), run `pip install -r requirements.txt`.
 
-For the LLM, Claude is the default; set `LLM_PROVIDER` / `LLM_MODEL` in `.env` to use
-OpenAI (`openai`, e.g. `gpt-4.1`) or Gemini (`google_genai`).
+You need two keys in `.env`:
+
+- **`CLEANJOBDATA_API_KEY`**: free 14-day trial, no card, at [cleanjobdata.com/signup](https://cleanjobdata.com/signup) (up to 300 requests/day and 20 jobs per request on the trial).
+- **One LLM key**, for the provider you choose in `.env`: `ANTHROPIC_API_KEY` (default: `LLM_PROVIDER=anthropic`, `LLM_MODEL=claude-sonnet-5-5`), `GOOGLE_API_KEY` (`google_genai`, e.g. `gemini-3.5-flash-lite`) or `OPENAI_API_KEY` (`openai`). `.env.example` shows each option. The sample runs in `samples/` were generated with Gemini.
+
+To use Adzuna instead of CleanJobData, set `JOBS_PROVIDER=adzuna` and its two keys (Adzuna asks for a billing card to activate full access).
 Keys live only in `.env`, which is git-ignored.
 
 ## Run
 
 ```bash
-python -m scout.cli "Data Analyst, Bangalore"                        # clear: goes straight through
-python -m scout.cli "Engineer, Texas"                                # ambiguous: pauses and asks you
-python -m scout.cli "Engineer, Texas" --approve-plan                 # also pauses to approve the search plan
-python -m scout.cli "Data Analyst, Bangalore" --save samples/my_run  # write brief.json/.md, questions, trace
-streamlit run app.py                                                 # minimal web UI that handles the pauses
+python -m scout "Data Analyst, Bangalore"                        # clear: goes straight through
+python -m scout "Engineer, Texas"                                # ambiguous: pauses and asks you
+python -m scout "Engineer, Texas" --approve-plan                 # also pauses to approve the search plan
+python -m scout "Data Analyst, Bangalore" --save samples/my_run  # write brief.json/.md, questions, trace
+streamlit run app.py                                             # minimal web UI that handles the pauses
 ```
 
-Generate the two sample runs with `bash scripts/make_samples.sh` (see `samples/README.md`).
+Put the request in quotes. Each run makes several LLM calls, so allow a minute or two.
+To regenerate the two sample runs, use `--save samples/data-analyst-bangalore` and
+`--approve-plan --save samples/engineer-texas` with the commands above
+(`scripts/make_samples.sh` does the same on macOS/Linux or Git Bash; see `samples/README.md`).
 
 ## Tests
 
 ```bash
-pytest -q
+pytest -q --deselect tests/test_ui.py
 ```
 
 The suite runs **offline**: a scripted fake LLM and a fake jobs-API HTTP layer (geo lookup, cursor pagination) are plugged into the two LLM seams and
 the HTTP seam, while the real graph, interrupt/resume, `@tool`, dedupe, stats and brief assembly all run.
 It covers: skipping the pause on a clear request, pause then resume on the same thread, vague answers terminating,
 broadening at most twice, >200 postings being batched, the cost cap, API timeouts, malformed LLM output, a model
-that skips the tool, no-salary data, the plan-approval pause, number auditing, and the UI flow.
+that skips the tool, no-salary data, the plan-approval pause and number auditing.
+`tests/test_ui.py` also tests the Streamlit flow, but it timed out on Python 3.14 in my environment (see Known limitations), so it is deselected above.
 
 ## Key design decisions
 
@@ -125,6 +133,8 @@ that skips the tool, no-salary data, the plan-approval pause, number auditing, a
   numbers; predicted pay is reported separately and flagged.
 - **Pause design.** `interrupt()` re-runs its node from the top on resume, so nothing with side effects precedes it in `clarify`.
   Only the questions are shown; answers are re-parsed together with the original request.
+- **Reliable LLM calls.** Structured output through Pydantic, up to 3 attempts on malformed output, an optional fallback model
+  (`LLM_FALLBACK_*` in `.env`), and request timeouts so a dead connection fails instead of hanging.
 
 ### Confidence thresholds
 
@@ -139,19 +149,22 @@ The outlook's confidence follows the demand evidence. Thresholds live in `stats.
 
 ## Known limitations
 
-- **Pay is sparse.** CleanJobData reports about 16% of postings with a salary (only where the employer publishes one), so the salary band is often based on few postings and is tagged accordingly. Adzuna's *predicted* salaries, if you use that provider, are excluded from headline figures.
+- **Pay is sparse and uneven.** In my sample runs pay was disclosed for about 3% of Bangalore postings (1 of 37) and about 29% of Austin postings (9 of 31), so the salary band is often based on few postings (or missing) and is tagged accordingly. Adzuna's *predicted* salaries, if you use that provider, are excluded from headline figures.
+- **Confidence tags measure sample size, not signal strength.** A finding backed by 30+ analysed postings is tagged High even if the specific claim (for example, a top skill) appears in only a small share of them. Top skills in small samples can also be skewed by a few employers posting many similar roles.
+- **Results vary between runs.** The LLM judges relevance and extracts skills, so two runs of the same request can analyse slightly different numbers of postings and rank skills differently.
 - **Source skew.** CleanJobData indexes employer ATS and career sites, so it over-represents larger employers and under-represents small businesses and job-board-only postings; "top employers" and demand reflect that.
-- **Mixed currencies and periods.** Postings state their own currency; those not matching the market currency are excluded (no FX conversion), and hourly values are detected by a threshold heuristic.
-- **Trial expiry.** The CleanJobData trial lasts 14 days and allows one account per person; switch provider or plan if you need it longer.
-- **Truncated descriptions (Adzuna only).** Adzuna returns ~500-character snippets, so skill shares are lower bounds with that provider.
-- **Hiring outlook is an inference.** The data has demand-side signals only (volume, recency, employer concentration, pay spread). There is no supply data, so the outlook says it is inferred and its confidence follows demand evidence.
-- **Title-based relevance filter.** The pre-filter that drives broadening is a token-overlap heuristic; unusual synonyms can be counted as irrelevant until the LLM relevance pass. The LLM pass only runs on selected postings.
+- **Mixed currencies and periods.** Postings state their own currency; those not matching the market currency are excluded (no FX conversion), and hourly values are detected by a threshold heuristic. Monthly salaries are not detected.
+- **Location lookup can miss.** Locations are resolved to IDs through the provider's geo endpoint. A small alias map (`PLACE_ALIASES` in `providers/cleanjobdata.py`: Bangalore→Bengaluru, Bombay→Mumbai, Calcutta→Kolkata, Madras→Chennai) handles common old names. Other spellings can still fail, in which case the search goes country-wide and the brief says so.
+- **Broadening trades precision for volume.** The second retry goes country-wide; the brief states this, but the numbers then describe a national market.
+- **Hiring outlook is an inference.** The data has demand-side signals only (volume, recency, employer concentration, pay spread). There is no supply data, so the outlook says it is inferred.
+- **Title-based relevance filter.** The pre-filter that drives broadening is a token-overlap heuristic; unusual synonyms can be counted as irrelevant until the LLM relevance pass.
 - **Fingerprint dedupe can over-merge.** Two genuinely separate openings with the same title, company and location are treated as one.
-- **No FX conversion.** If the user asks for a currency other than the market's, pay stays in the local currency and the brief says so.
-- **Location lookup can miss.** Locations are resolved to IDs through the provider's geo endpoint (e.g. a spelling like "Bangalore" vs "Bengaluru"). If it cannot be resolved, the search goes country-wide and the brief says so.
-- **Hourly detection is a threshold heuristic** and monthly salaries are not detected. IQR trimming catches some, not all, of these.
-- **Broadening trades precision for volume.** The second retry goes country-wide; the brief states this loudly, but the numbers then describe a national market.
+- **Clarifying-question de-duplication is keyword-based.** Code-generated questions are skipped when the model already asked about the same topic, but unusual wording can slip through.
+- **Network workaround.** On some networks a broken IPv6 route makes connections hang, so `llm.py` forces IPv4. This is a workaround, not a general fix.
+- **UI test.** `tests/test_ui.py` (Streamlit `AppTest`) timed out on Python 3.14 in my environment. I verified the UI by hand. Use `pytest -q --deselect tests/test_ui.py`, or try Python 3.12.
+- **Presentation rough edges.** Some shares print as decimals (0.452) instead of percentages.
 - **Limited market list.** Only countries in `config.COUNTRY_CURRENCY` are supported; others trigger a clarifying question and, on the final round, a US assumption.
+- **Trial expiry.** The CleanJobData trial lasts 14 days and allows one account per person.
 - **MemorySaver is in-process.** A paused run is lost if the process restarts; swap in `SqliteSaver`/`PostgresSaver` for durability.
 
 ## Project layout
