@@ -1,30 +1,30 @@
 {
   "role": "Data Analyst",
   "location": "Bangalore",
-  "summary": "The market for Data Analysts in Bangalore shows active demand with 73 analysed postings from 55 unique employers. Pay is disclosed for very few postings, so salary figures should be treated with caution. Key technical requirements centre around SQL, Python, and Power BI.",
+  "summary": "The market for Data Analyst roles in Bangalore shows active demand with 37 postings analysed across 33 unique employers. Pay disclosure is extremely limited, with salary figures available for only 1 posting. SQL and Python lead the required technical skill set.",
   "insights": [
     {
       "dimension": "demand",
-      "finding": "There were 73 total postings analysed across 55 unique employers in Bangalore.",
-      "postings_behind": 73,
+      "finding": "Out of 37 analyzed postings, all 100 percent were posted in the last 14 days with 33 unique employers.",
+      "postings_behind": 37,
       "confidence": "High"
     },
     {
       "dimension": "compensation",
-      "finding": "Only 1.0 percent of postings disclose pay, meaning salary figures are sparse.",
+      "finding": "Pay is disclosed for only 3 percent of postings, so salary figures are less reliable.",
       "postings_behind": 1,
       "confidence": "Low"
     },
     {
       "dimension": "skills",
-      "finding": "SQL is the most requested skill, appearing in 22 postings.",
-      "postings_behind": 73,
+      "finding": "SQL is the most requested skill, appearing in 24 out of 37 postings.",
+      "postings_behind": 37,
       "confidence": "High"
     },
     {
       "dimension": "competition",
-      "finding": "The top 5 employers account for a 0.247 share of the postings.",
-      "postings_behind": 73,
+      "finding": "The top 5 employers account for a 0.243 share of the postings behind this analysis.",
+      "postings_behind": 37,
       "confidence": "High"
     }
   ],
@@ -36,70 +36,70 @@
       "Python",
       "Power BI",
       "Excel",
+      "Statistics",
       "Tableau",
-      "Salesforce",
-      "Databricks",
-      "Looker"
+      "Azure",
+      "ETL"
     ]
   },
   "hiring_outlook": {
     "rating": "Competitive",
-    "reason": "Inferred from 73 active postings and 55 unique employers showing dispersed demand.",
+    "reason": "Inferred from 37 postings showing multiple unique employers and thin pay disclosure.",
     "confidence": "High"
   },
   "run_notes": {
     "questions_asked": [],
     "answers_given": [],
-    "postings_fetched": 73,
-    "postings_analysed": 73,
+    "postings_fetched": 37,
+    "postings_analysed": 37,
     "searches_run": [
-      "search_jobs(country='in', max_days_old=30, where='Bangalore', what='Data Analyst', pages=2) -> 40 postings [city: Bengaluru, Karnataka, India]",
-      "search_jobs(pages=2, max_days_old=30, country='in', where='Bangalore', what='Business Analyst') -> 40 postings [city: Bengaluru, Karnataka, India]",
-      "search_jobs(where='Bangalore', what='Data Analytics Specialist', max_days_old=30, country='in', pages=2) -> 0 postings [city: Bengaluru, Karnataka, India]"
+      "search_jobs(what='Data Analyst', pages=2, country='in', max_days_old=30, where='Bangalore') -> 40 postings [city: Bengaluru, Karnataka, India]",
+      "search_jobs(country='in', max_days_old=30, what='Business Intelligence Analyst', where='Bangalore', pages=2) -> 0 postings [city: Bengaluru, Karnataka, India]",
+      "search_jobs(what='Data Analytics Specialist', pages=2, where='Bangalore', country='in', max_days_old=30) -> 0 postings [city: Bengaluru, Karnataka, India]"
     ],
     "assumptions": []
   },
   "evidence": {
     "stats": {
-      "n_fetched": 73,
-      "n_analysed": 73,
+      "n_fetched": 37,
+      "n_analysed": 37,
       "n_dropped_offtopic": 0,
-      "n_extraction_fallback": 0,
+      "n_extraction_fallback": 37,
       "demand": {
-        "n_postings": 73,
-        "unique_employers": 55,
+        "n_postings": 37,
+        "unique_employers": 33,
         "top_employers": [
           {
-            "employer": "PwC",
-            "postings": 6
+            "employer": "JPMorgan Chase",
+            "postings": 2
           },
           {
             "employer": "Smiths Group",
-            "postings": 3
+            "postings": 2
           },
           {
             "employer": "Genpact",
-            "postings": 3
+            "postings": 2
           },
           {
-            "employer": "Eurofins",
-            "postings": 3
+            "employer": "PwC",
+            "postings": 2
           },
           {
-            "employer": "RTX Corporation",
-            "postings": 3
+            "employer": "Cisco",
+            "postings": 1
           }
         ],
-        "top5_employer_share": 0.247,
+        "top5_employer_share": 0.243,
         "median_age_days": 5.4,
         "share_posted_last_14d": 1.0,
-        "age_known_for": 73
+        "age_known_for": 37
       },
       "salary": {
         "currency": "INR",
         "period": "year",
-        "n_postings": 73,
-        "disclosure_share": 0.014,
+        "n_postings": 37,
+        "disclosure_share": 0.027,
         "predicted_share": 0.0,
         "disclosed": {
           "n": 1,
@@ -125,82 +125,82 @@
         "other_currency_excluded": 0
       },
       "skills": {
-        "n_postings": 73,
+        "n_postings": 37,
         "top": [
           {
             "skill": "SQL",
-            "postings": 22,
-            "share": 0.301
+            "postings": 24,
+            "share": 0.649
           },
           {
             "skill": "Python",
-            "postings": 16,
-            "share": 0.219
+            "postings": 18,
+            "share": 0.486
           },
           {
             "skill": "Power BI",
             "postings": 13,
-            "share": 0.178
+            "share": 0.351
           },
           {
             "skill": "Excel",
             "postings": 12,
-            "share": 0.164
+            "share": 0.324
+          },
+          {
+            "skill": "Statistics",
+            "postings": 11,
+            "share": 0.297
           },
           {
             "skill": "Tableau",
             "postings": 11,
-            "share": 0.151
-          },
-          {
-            "skill": "Salesforce",
-            "postings": 8,
-            "share": 0.11
-          },
-          {
-            "skill": "Databricks",
-            "postings": 5,
-            "share": 0.068
-          },
-          {
-            "skill": "Looker",
-            "postings": 5,
-            "share": 0.068
-          },
-          {
-            "skill": "SAP",
-            "postings": 5,
-            "share": 0.068
-          },
-          {
-            "skill": "R",
-            "postings": 5,
-            "share": 0.068
+            "share": 0.297
           },
           {
             "skill": "Azure",
-            "postings": 4,
-            "share": 0.055
+            "postings": 8,
+            "share": 0.216
+          },
+          {
+            "skill": "ETL",
+            "postings": 7,
+            "share": 0.189
+          },
+          {
+            "skill": "Looker",
+            "postings": 6,
+            "share": 0.162
           },
           {
             "skill": "AWS",
             "postings": 4,
-            "share": 0.055
+            "share": 0.108
           },
           {
-            "skill": "Claude Code",
+            "skill": "Salesforce",
+            "postings": 4,
+            "share": 0.108
+          },
+          {
+            "skill": "Pandas",
+            "postings": 4,
+            "share": 0.108
+          },
+          {
+            "skill": "Git",
             "postings": 3,
-            "share": 0.041
+            "share": 0.081
+          },
+          {
+            "skill": "GCP",
+            "postings": 3,
+            "share": 0.081
           },
           {
             "skill": "Snowflake",
             "postings": 3,
-            "share": 0.041
-          },
-          {
-            "skill": "VBA",
-            "postings": 3,
-            "share": 0.041
+            "share": 0.081
           }
         ]
       }

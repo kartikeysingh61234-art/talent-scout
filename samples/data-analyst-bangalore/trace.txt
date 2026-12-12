@@ -1,8 +1,7 @@
 intake: Request is clear; no clarification needed.
-plan: titles=['Data Analyst', 'Business Analyst', 'Data Analytics Specialist'] where='Bangalore' days=30
-fetch: +80 raw, 73 unique after dedupe, 73 title-relevant.
-prepare_analysis: 73 postings selected for analysis.
-batch 0: 40 postings analysed by LLM.
-batch 1: 33 postings analysed by LLM.
-aggregate: 73 relevant postings after LLM relevance check (0 dropped as off-topic).
+plan: titles=['Data Analyst', 'Business Intelligence Analyst', 'Data Analytics Specialist'] where='Bangalore' days=30
+fetch: +40 raw, 37 unique after dedupe, 37 title-relevant.
+prepare_analysis: 37 postings selected for analysis.
+batch 0: LLM extraction failed (GoogleAPIError); used keyword fallback.
+aggregate: 37 relevant postings after LLM relevance check (0 dropped as off-topic).
 write_brief: brief generated and verified.

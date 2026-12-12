@@ -1,30 +1,30 @@
 # Talent Market Brief: Data Analyst, Bangalore
 
 ## Summary
-The market for Data Analysts in Bangalore shows active demand with 73 analysed postings from 55 unique employers. Pay is disclosed for very few postings, so salary figures should be treated with caution. Key technical requirements centre around SQL, Python, and Power BI.
+The market for Data Analyst roles in Bangalore shows active demand with 37 postings analysed across 33 unique employers. Pay disclosure is extremely limited, with salary figures available for only 1 posting. SQL and Python lead the required technical skill set.
 
 ## Hiring outlook: Competitive
-Inferred from 73 active postings and 55 unique employers showing dispersed demand. *(confidence: High)*
+Inferred from 37 postings showing multiple unique employers and thin pay disclosure. *(confidence: High)*
 
 ## Insights
 
-- **Demand** · `High` · 73 postings: There were 73 total postings analysed across 55 unique employers in Bangalore.
-- **Compensation** · `Low` · 1 postings: Only 1.0 percent of postings disclose pay, meaning salary figures are sparse.
-- **Skills** · `High` · 73 postings: SQL is the most requested skill, appearing in 22 postings.
-- **Competition** · `High` · 73 postings: The top 5 employers account for a 0.247 share of the postings.
+- **Demand** · `High` · 37 postings: Out of 37 analyzed postings, all 100 percent were posted in the last 14 days with 33 unique employers.
+- **Compensation** · `Low` · 1 postings: Pay is disclosed for only 3 percent of postings, so salary figures are less reliable.
+- **Skills** · `High` · 37 postings: SQL is the most requested skill, appearing in 24 out of 37 postings.
+- **Competition** · `High` · 37 postings: The top 5 employers account for a 0.243 share of the postings behind this analysis.
 
 ## Recommendations
 - **Suggested job title:** Data Analyst
 - **Salary band:** Insufficient pay data to recommend a band
-- **Lead the job description with:** SQL, Python, Power BI, Excel, Tableau, Salesforce, Databricks, Looker
+- **Lead the job description with:** SQL, Python, Power BI, Excel, Statistics, Tableau, Azure, ETL
 
 ## Run notes
-- Postings fetched: 73; analysed: 73
+- Postings fetched: 37; analysed: 37
 - Clarifying questions: none needed
 - Searches run:
-  - search_jobs(country='in', max_days_old=30, where='Bangalore', what='Data Analyst', pages=2) -> 40 postings [city: Bengaluru, Karnataka, India]
-  - search_jobs(pages=2, max_days_old=30, country='in', where='Bangalore', what='Business Analyst') -> 40 postings [city: Bengaluru, Karnataka, India]
-  - search_jobs(where='Bangalore', what='Data Analytics Specialist', max_days_old=30, country='in', pages=2) -> 0 postings [city: Bengaluru, Karnataka, India]
+  - search_jobs(what='Data Analyst', pages=2, country='in', max_days_old=30, where='Bangalore') -> 40 postings [city: Bengaluru, Karnataka, India]
+  - search_jobs(country='in', max_days_old=30, what='Business Intelligence Analyst', where='Bangalore', pages=2) -> 0 postings [city: Bengaluru, Karnataka, India]
+  - search_jobs(what='Data Analytics Specialist', pages=2, where='Bangalore', country='in', max_days_old=30) -> 0 postings [city: Bengaluru, Karnataka, India]
 
 ## Sample source postings
 - Data Operations Analyst · JPMorgan Chase · https://cleanjobdata.com/apply/136211303
