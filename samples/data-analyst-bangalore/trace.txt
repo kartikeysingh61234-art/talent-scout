@@ -1,7 +1,7 @@
 intake: Request is clear; no clarification needed.
 plan: titles=['Data Analyst', 'Business Intelligence Analyst', 'Data Analytics Specialist'] where='Bangalore' days=30
-fetch: +20 raw, 20 unique after dedupe, 20 title-relevant.
-prepare_analysis: 20 postings selected for analysis.
-batch 0: 20 postings analysed by LLM.
-aggregate: 20 relevant postings after LLM relevance check (0 dropped as off-topic).
+fetch: +40 raw, 37 unique after dedupe, 37 title-relevant.
+prepare_analysis: 37 postings selected for analysis.
+batch 0: 37 postings analysed by LLM.
+aggregate: 37 relevant postings after LLM relevance check (0 dropped as off-topic).
 write_brief: brief generated and verified.

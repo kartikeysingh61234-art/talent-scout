@@ -1,31 +1,31 @@
 {
   "role": "Data Analyst",
   "location": "Bangalore",
-  "summary": "Based on 20 analyzed job postings for Data Analyst in Bangalore, the market shows active hiring with 80 percent of roles posted in the last 14 days and 18 unique employers. Pay is currently not disclosed in any of the analyzed postings, so salary figures cannot be determined. Top required skills include SQL and AI.",
+  "summary": "The Bangalore market for Data Analyst shows moderate demand with 37 analysed postings from 33 unique employers. Pay is disclosed for only 3 percent of postings, making compensation figures less reliable. Demand is distributed across multiple employers with a top five employer share of 0.243.",
   "insights": [
     {
       "dimension": "demand",
-      "finding": "Out of 20 analyzed postings, 80 percent were posted in the last 14 days.",
-      "postings_behind": 20,
-      "confidence": "Medium"
+      "finding": "There were 37 total postings analysed for the role in Bangalore across 33 unique employers.",
+      "postings_behind": 37,
+      "confidence": "High"
     },
     {
       "dimension": "compensation",
-      "finding": "Only 0 percent of postings disclose pay, so salary figures are not available.",
-      "postings_behind": 0,
+      "finding": "Salary is disclosed for only 1 out of 37 postings, which represents a 0.027 disclosure share.",
+      "postings_behind": 1,
       "confidence": "Low"
     },
     {
       "dimension": "skills",
-      "finding": "SQL and AI are the most requested skills, each appearing in 4 out of 20 postings.",
-      "postings_behind": 20,
-      "confidence": "Medium"
+      "finding": "SQL is the top requested skill appearing in 4 postings with a 0.108 share.",
+      "postings_behind": 37,
+      "confidence": "High"
     },
     {
       "dimension": "competition",
-      "finding": "There are 18 unique employers across 20 postings, with a top 5 employer share of 0.35.",
-      "postings_behind": 20,
-      "confidence": "Medium"
+      "finding": "The top five employers account for a 0.243 share of the total postings.",
+      "postings_behind": 37,
+      "confidence": "High"
     }
   ],
   "recommendations": {
@@ -33,135 +33,155 @@
     "salary_band": "Insufficient pay data to recommend a band",
     "top_skills": [
       "SQL",
-      "AI",
       "Power BI",
       "DAX",
-      "Power Query",
-      "ERP",
-      "CRM",
-      "Tableau"
+      "Salesforce",
+      "Tableau",
+      "Power Query"
     ]
   },
   "hiring_outlook": {
     "rating": "Competitive",
-    "reason": "Inferred from 20 postings showing active recent demand distributed across 18 unique employers with no pay disclosed.",
-    "confidence": "Medium"
+    "reason": "Inferred from 37 postings and 33 unique employers indicating distributed demand with low pay disclosure.",
+    "confidence": "High"
   },
   "run_notes": {
     "questions_asked": [],
     "answers_given": [],
-    "postings_fetched": 20,
-    "postings_analysed": 20,
+    "postings_fetched": 37,
+    "postings_analysed": 37,
     "searches_run": [
-      "search_jobs(where='Bangalore', pages=2, country='in', what='Data Analyst', max_days_old=30) -> 20 postings [city: Bengaluru, Karnataka, India]",
-      "search_jobs(what='Business Intelligence Analyst', max_days_old=30, where='Bangalore', pages=2, country='in') -> 0 postings [city: Bengaluru, Karnataka, India]",
-      "search_jobs(max_days_old=30, where='Bangalore', what='Data Analytics Specialist', pages=2, country='in') -> 0 postings [city: Bengaluru, Karnataka, India]"
+      "search_jobs(what='Data Analyst', max_days_old=30, pages=2, where='Bangalore', country='in') -> 40 postings [city: Bengaluru, Karnataka, India]",
+      "search_jobs(country='in', pages=2, where='Bangalore', max_days_old=30, what='Business Intelligence Analyst') -> 0 postings [city: Bengaluru, Karnataka, India]",
+      "search_jobs(max_days_old=30, where='Bangalore', country='in', pages=2, what='Data Analytics Specialist') -> 0 postings [city: Bengaluru, Karnataka, India]"
     ],
     "assumptions": []
   },
   "evidence": {
     "stats": {
-      "n_fetched": 20,
-      "n_analysed": 20,
+      "n_fetched": 37,
+      "n_analysed": 37,
       "n_dropped_offtopic": 0,
       "n_extraction_fallback": 0,
       "demand": {
-        "n_postings": 20,
-        "unique_employers": 18,
+        "n_postings": 37,
+        "unique_employers": 33,
         "top_employers": [
+          {
+            "employer": "JPMorgan Chase",
+            "postings": 2
+          },
           {
             "employer": "Smiths Group",
             "postings": 2
           },
           {
-            "employer": "Eurofins",
+            "employer": "Genpact",
+            "postings": 2
+          },
+          {
+            "employer": "PwC",
             "postings": 2
           },
           {
             "employer": "Cisco",
             "postings": 1
-          },
-          {
-            "employer": "Capco",
-            "postings": 1
-          },
-          {
-            "employer": "Danaher",
-            "postings": 1
           }
         ],
-        "top5_employer_share": 0.35,
+        "top5_employer_share": 0.243,
         "median_age_days": 5.4,
-        "share_posted_last_14d": 0.8,
-        "age_known_for": 20
+        "share_posted_last_14d": 1.0,
+        "age_known_for": 37
       },
       "salary": {
         "currency": "INR",
         "period": "year",
-        "n_postings": 20,
-        "disclosure_share": 0.0,
+        "n_postings": 37,
+        "disclosure_share": 0.027,
         "predicted_share": 0.0,
         "disclosed": {
-          "n": 0
+          "n": 1,
+          "median": 1500000,
+          "p25": 1500000,
+          "p75": 1500000,
+          "min": 1500000,
+          "max": 1500000,
+          "relative_spread": 0.0,
+          "outliers_dropped": 0
         },
         "including_predicted": {
-          "n": 0
+          "n": 1,
+          "median": 1500000,
+          "p25": 1500000,
+          "p75": 1500000,
+          "min": 1500000,
+          "max": 1500000,
+          "relative_spread": 0.0,
+          "outliers_dropped": 0
         },
         "converted_from_hourly": 0,
         "other_currency_excluded": 0
       },
       "skills": {
-        "n_postings": 20,
+        "n_postings": 37,
         "top": [
           {
             "skill": "SQL",
             "postings": 4,
-            "share": 0.2
-          },
-          {
-            "skill": "AI",
-            "postings": 4,
-            "share": 0.2
+            "share": 0.108
           },
           {
             "skill": "Power BI",
             "postings": 3,
-            "share": 0.15
+            "share": 0.081
           },
           {
             "skill": "DAX",
             "postings": 2,
-            "share": 0.1
+            "share": 0.054
           },
           {
-            "skill": "Power Query",
+            "skill": "Salesforce",
             "postings": 1,
-            "share": 0.05
-          },
-          {
-            "skill": "ERP",
-            "postings": 1,
-            "share": 0.05
-          },
-          {
-            "skill": "CRM",
-            "postings": 1,
-            "share": 0.05
+            "share": 0.027
           },
           {
             "skill": "Tableau",
             "postings": 1,
-            "share": 0.05
+            "share": 0.027
+          },
+          {
+            "skill": "Power Query",
+            "postings": 1,
+            "share": 0.027
           }
         ]
       }
     },
     "sample_postings": [
       {
+        "id": "136211303",
+        "title": "Data Operations Analyst",
+        "company": "JPMorgan Chase",
+        "url": "https://cleanjobdata.com/apply/136211303"
+      },
+      {
         "id": "136272972",
         "title": "Data Analyst",
         "company": "Cisco",
         "url": "https://cleanjobdata.com/apply/136272972"
+      },
+      {
+        "id": "135929809",
+        "title": "Clinical Data Svs Analyst",
+        "company": "Accenture",
+        "url": "https://cleanjobdata.com/apply/135929809"
+      },
+      {
+        "id": "135852152",
+        "title": "Senior Analyst/Associate - Data Analyst",
+        "company": "Future Standard",
+        "url": "https://cleanjobdata.com/apply/135852152"
       },
       {
         "id": "136267986",
@@ -170,22 +190,16 @@
         "url": "https://cleanjobdata.com/apply/136267986"
       },
       {
-        "id": "134118511",
-        "title": "Data Analyst",
-        "company": "Danaher",
-        "url": "https://cleanjobdata.com/apply/134118511"
+        "id": "136272574",
+        "title": "Mater Data Management Analyst",
+        "company": "Illumina",
+        "url": "https://cleanjobdata.com/apply/136272574"
       },
       {
-        "id": "130449613",
-        "title": "Data Analyst",
-        "company": "Smiths Group",
-        "url": "https://cleanjobdata.com/apply/130449613"
-      },
-      {
-        "id": "124757451",
-        "title": "Data Analyst",
-        "company": "Eurofins",
-        "url": "https://cleanjobdata.com/apply/124757451"
+        "id": "135844220",
+        "title": "Pricing Systems & Data Analyst",
+        "company": "Lseg",
+        "url": "https://cleanjobdata.com/apply/135844220"
       },
       {
         "id": "122532499",
@@ -200,22 +214,10 @@
         "url": "https://cleanjobdata.com/apply/135093453"
       },
       {
-        "id": "135195593",
-        "title": "Senior Data Analyst",
-        "company": "Wasatchproperty",
-        "url": "https://cleanjobdata.com/apply/135195593"
-      },
-      {
-        "id": "134169438",
-        "title": "Staff Data Analyst",
-        "company": "Truecaller",
-        "url": "https://cleanjobdata.com/apply/134169438"
-      },
-      {
-        "id": "134776917",
-        "title": "Data Analyst II",
-        "company": "Fedex",
-        "url": "https://cleanjobdata.com/apply/134776917"
+        "id": "135423369",
+        "title": "Lead Data Analyst 4C",
+        "company": "Genpact",
+        "url": "https://cleanjobdata.com/apply/135423369"
       }
     ]
   }

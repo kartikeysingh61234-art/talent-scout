@@ -98,7 +98,7 @@ class CleanJobDataProvider:
     def search(self, what: str, where: str, country: str, pages: int, max_days_old: int | None) -> SearchResult:
         iso = country.upper()
         geo_params, scope, degraded = self._resolve_location(where, iso)
-        params: dict[str, Any] = {"title": what, "sort_by": "relevance", "extra_fields": "description", "limit": 100, **geo_params}
+        params: dict[str, Any] = {"title": what, "extra_fields": "description", "limit": 100, **geo_params}
         if max_days_old:
             params["max_age"] = f"{max_days_old}d"
         postings: list[dict[str, Any]] = []
