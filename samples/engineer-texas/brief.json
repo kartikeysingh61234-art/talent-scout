@@ -1,218 +1,260 @@
 {
   "role": "Software Engineer",
   "location": "Austin, Texas",
-  "summary": "The talent market for Software Engineer in Austin, Texas shows active hiring with 31 analysed postings across 20 unique employers. Pay is disclosed for few postings at only 29 percent, and Java emerges as the top requested skill.",
+  "summary": "The Software Engineer market in Austin, Texas shows active hiring demand across 48 analyzed postings from 29 unique employers. Pay is disclosed for 15 postings, and Java and Python lead the required technical skills.",
   "insights": [
     {
       "dimension": "demand",
-      "finding": "Analysis is based on 31 postings from 20 unique employers with 74.2 percent posted in the last 14 days.",
-      "postings_behind": 31,
+      "finding": "Analysis is based on 48 postings with a median posting age of 3.4 days.",
+      "postings_behind": 48,
       "confidence": "High"
     },
     {
       "dimension": "compensation",
-      "finding": "Pay is disclosed for few postings with only 9 out of 31 postings providing salary data.",
-      "postings_behind": 9,
-      "confidence": "Low"
+      "finding": "Salary data is disclosed for 15 postings showing a median of 178175 USD per year.",
+      "postings_behind": 15,
+      "confidence": "Medium"
     },
     {
       "dimension": "skills",
-      "finding": "Java is the most requested skill, appearing in 3 of the 31 analysed postings.",
-      "postings_behind": 31,
+      "finding": "Java appears in 19 postings making it the most requested skill in the dataset.",
+      "postings_behind": 48,
       "confidence": "High"
     },
     {
       "dimension": "competition",
-      "finding": "The top 5 employers account for a share of 0.452 of the total postings.",
-      "postings_behind": 31,
+      "finding": "The top 5 employers account for 0.417 of the share across 29 unique employers.",
+      "postings_behind": 48,
       "confidence": "High"
     }
   ],
   "recommendations": {
     "suggested_title": "Software Engineer",
-    "salary_band": "USD 142,500 – 217,000 per year (median 167,500; 9 postings with disclosed pay)",
+    "salary_band": "USD 148,288 – 209,562 per year (median 178,175; 15 postings with disclosed pay)",
     "top_skills": [
       "Java",
-      "Ruby",
-      "Spinnaker",
-      "Kubernetes",
       "Python",
-      "Docker",
-      "Groovy",
-      "AWS"
+      "AWS",
+      "Git",
+      "Linux",
+      "TypeScript",
+      "React",
+      "Azure"
     ]
   },
   "hiring_outlook": {
     "rating": "Competitive",
-    "reason": "Inferred from postings due to moderate demand volume and employer concentration where top employers hold a 0.452 share.",
+    "reason": "Inferred from 48 postings and 29 unique employers where pay is disclosed for 15 postings.",
     "confidence": "High"
   },
   "run_notes": {
     "questions_asked": [
       "Which kind of engineer: software, civil, mechanical, electrical, or another discipline?",
-      "Which city or area in Texas would you like to target?"
+      "Are you looking for positions across the entire state of Texas or a specific city like Austin or Houston?"
     ],
     "answers_given": [
       "software",
-      "austin"
+      "Austin"
     ],
-    "postings_fetched": 35,
-    "postings_analysed": 31,
+    "postings_fetched": 56,
+    "postings_analysed": 48,
     "searches_run": [
-      "search_jobs(max_days_old=30, pages=2, country='us', where='Austin, Texas', what='Software Engineer') -> 20 postings [city: Austin, Texas, United States]",
-      "search_jobs(where='Austin, Texas', pages=2, what='Software Developer', max_days_old=30, country='us') -> 20 postings [city: Austin, Texas, United States]",
-      "search_jobs(country='us', max_days_old=30, pages=2, where='Austin, Texas', what='Full Stack Engineer') -> 3 postings [city: Austin, Texas, United States]",
-      "search_jobs(country='us', pages=2, what='Back End Developer', max_days_old=30, where='Austin, Texas') -> 0 postings [city: Austin, Texas, United States]"
+      "search_jobs(what='Software Engineer', where='Austin, Texas', max_days_old=30, pages=2, country='us') -> 40 postings [city: Austin, Texas, United States]",
+      "search_jobs(where='Austin, Texas', what='Software Developer', pages=2, country='us', max_days_old=30) -> 21 postings [city: Austin, Texas, United States]",
+      "search_jobs(what='Software Programmer', pages=1, country='us', where='Austin, Texas', max_days_old=30) -> 0 postings [city: Austin, Texas, United States]",
+      "search_jobs(where='Austin, Texas', pages=1, what='Full Stack Engineer', max_days_old=30, country='us') -> 3 postings [city: Austin, Texas, United States]"
     ],
     "assumptions": []
   },
   "evidence": {
     "stats": {
-      "n_fetched": 35,
-      "n_analysed": 31,
+      "n_fetched": 56,
+      "n_analysed": 48,
       "n_dropped_offtopic": 0,
       "n_extraction_fallback": 0,
       "demand": {
-        "n_postings": 31,
-        "unique_employers": 20,
+        "n_postings": 48,
+        "unique_employers": 29,
         "top_employers": [
           {
             "employer": "Paypal",
-            "postings": 4
+            "postings": 6
           },
           {
             "employer": "Oracle",
+            "postings": 5
+          },
+          {
+            "employer": "Expedia",
+            "postings": 3
+          },
+          {
+            "employer": "Charles Schwab Corporation",
             "postings": 3
           },
           {
             "employer": "Oracle Corporation",
             "postings": 3
-          },
-          {
-            "employer": "Q2ebanking",
-            "postings": 2
-          },
-          {
-            "employer": "webAI",
-            "postings": 2
           }
         ],
-        "top5_employer_share": 0.452,
-        "median_age_days": 5.3,
-        "share_posted_last_14d": 0.742,
-        "age_known_for": 31
+        "top5_employer_share": 0.417,
+        "median_age_days": 3.4,
+        "share_posted_last_14d": 0.938,
+        "age_known_for": 48
       },
       "salary": {
         "currency": "USD",
         "period": "year",
-        "n_postings": 31,
-        "disclosure_share": 0.29,
+        "n_postings": 48,
+        "disclosure_share": 0.312,
         "predicted_share": 0.0,
         "disclosed": {
-          "n": 9,
-          "median": 167500,
-          "p25": 142500,
-          "p75": 217000,
-          "min": 115500,
-          "max": 221250,
-          "relative_spread": 0.445,
+          "n": 15,
+          "median": 178175,
+          "p25": 148288,
+          "p75": 209562,
+          "min": 105400,
+          "max": 277250,
+          "relative_spread": 0.344,
           "outliers_dropped": 0
         },
         "including_predicted": {
-          "n": 9,
-          "median": 167500,
-          "p25": 142500,
-          "p75": 217000,
-          "min": 115500,
-          "max": 221250,
-          "relative_spread": 0.445,
+          "n": 15,
+          "median": 178175,
+          "p25": 148288,
+          "p75": 209562,
+          "min": 105400,
+          "max": 277250,
+          "relative_spread": 0.344,
           "outliers_dropped": 0
         },
         "converted_from_hourly": 0,
         "other_currency_excluded": 0
       },
       "skills": {
-        "n_postings": 31,
+        "n_postings": 48,
         "top": [
           {
             "skill": "Java",
-            "postings": 3,
-            "share": 0.097
-          },
-          {
-            "skill": "Ruby",
-            "postings": 2,
-            "share": 0.065
-          },
-          {
-            "skill": "Spinnaker",
-            "postings": 2,
-            "share": 0.065
-          },
-          {
-            "skill": "Kubernetes",
-            "postings": 2,
-            "share": 0.065
+            "postings": 19,
+            "share": 0.396
           },
           {
             "skill": "Python",
-            "postings": 2,
-            "share": 0.065
-          },
-          {
-            "skill": "Docker",
-            "postings": 2,
-            "share": 0.065
-          },
-          {
-            "skill": "Groovy",
-            "postings": 2,
-            "share": 0.065
+            "postings": 17,
+            "share": 0.354
           },
           {
             "skill": "AWS",
-            "postings": 2,
-            "share": 0.065
+            "postings": 11,
+            "share": 0.229
+          },
+          {
+            "skill": "Git",
+            "postings": 10,
+            "share": 0.208
+          },
+          {
+            "skill": "Linux",
+            "postings": 9,
+            "share": 0.188
+          },
+          {
+            "skill": "TypeScript",
+            "postings": 9,
+            "share": 0.188
+          },
+          {
+            "skill": "React",
+            "postings": 8,
+            "share": 0.167
           },
           {
             "skill": "Azure",
-            "postings": 2,
-            "share": 0.065
+            "postings": 8,
+            "share": 0.167
           },
           {
             "skill": "GCP",
-            "postings": 2,
-            "share": 0.065
-          },
-          {
-            "skill": "HTTP",
-            "postings": 2,
-            "share": 0.065
-          },
-          {
-            "skill": "REST API",
-            "postings": 2,
-            "share": 0.065
+            "postings": 7,
+            "share": 0.146
           },
           {
             "skill": "C++",
-            "postings": 2,
-            "share": 0.065
+            "postings": 7,
+            "share": 0.146
           },
           {
-            "skill": "APIs",
-            "postings": 1,
-            "share": 0.032
+            "skill": "Kotlin",
+            "postings": 7,
+            "share": 0.146
           },
           {
-            "skill": "Android",
-            "postings": 1,
-            "share": 0.032
+            "skill": "GraphQL",
+            "postings": 6,
+            "share": 0.125
+          },
+          {
+            "skill": "Go",
+            "postings": 6,
+            "share": 0.125
+          },
+          {
+            "skill": "JavaScript",
+            "postings": 6,
+            "share": 0.125
+          },
+          {
+            "skill": "Kubernetes",
+            "postings": 6,
+            "share": 0.125
           }
         ]
       }
     },
     "sample_postings": [
+      {
+        "id": "121951319",
+        "title": "Principal Software Development Engineer",
+        "company": "Expedia",
+        "url": "https://cleanjobdata.com/apply/121951319"
+      },
+      {
+        "id": "136367217",
+        "title": "Staff Software Engineer, Enterprise Infrastructure",
+        "company": "T1 Energy",
+        "url": "https://cleanjobdata.com/apply/136367217"
+      },
+      {
+        "id": "136290900",
+        "title": "Senior Software Engineer I, Product Partnerships",
+        "company": "Braze",
+        "url": "https://cleanjobdata.com/apply/136290900"
+      },
+      {
+        "id": "135658809",
+        "title": "Senior Software Engineer (Front End)",
+        "company": "Arrive Logistics",
+        "url": "https://cleanjobdata.com/apply/135658809"
+      },
+      {
+        "id": "136272994",
+        "title": "Software Engineer Full Stack / Backend I (Full Time) - United States",
+        "company": "Cisco",
+        "url": "https://cleanjobdata.com/apply/136272994"
+      },
+      {
+        "id": "135508944",
+        "title": "Lead Principal Data Systems Software Engineer",
+        "company": "Oracle",
+        "url": "https://cleanjobdata.com/apply/135508944"
+      },
+      {
+        "id": "135480389",
+        "title": "Senior Software Engineer, Documents",
+        "company": "GoodLeap",
+        "url": "https://cleanjobdata.com/apply/135480389"
+      },
       {
         "id": "115883987",
         "title": "Software Engineer",
@@ -220,58 +262,16 @@
         "url": "https://cleanjobdata.com/apply/115883987"
       },
       {
-        "id": "134939820",
-        "title": "Software Engineer",
-        "company": "Paypal",
-        "url": "https://cleanjobdata.com/apply/134939820"
-      },
-      {
-        "id": "132722579",
-        "title": "Software Engineer",
-        "company": "Q2ebanking",
-        "url": "https://cleanjobdata.com/apply/132722579"
-      },
-      {
-        "id": "132199083",
-        "title": "Software Engineer",
-        "company": "Method Financial",
-        "url": "https://cleanjobdata.com/apply/132199083"
-      },
-      {
-        "id": "128236636",
-        "title": "Software Engineer",
-        "company": "Vestwell",
-        "url": "https://cleanjobdata.com/apply/128236636"
-      },
-      {
-        "id": "128420533",
-        "title": "Software Engineer",
-        "company": "webAI",
-        "url": "https://cleanjobdata.com/apply/128420533"
-      },
-      {
-        "id": "127312192",
-        "title": "Software Engineer",
-        "company": "Kestra",
-        "url": "https://cleanjobdata.com/apply/127312192"
-      },
-      {
-        "id": "127621932",
-        "title": "Software Engineer",
-        "company": "Kestra Financial",
-        "url": "https://cleanjobdata.com/apply/127621932"
-      },
-      {
-        "id": "123152088",
-        "title": "Software Engineer",
-        "company": "Sustainment",
-        "url": "https://cleanjobdata.com/apply/123152088"
-      },
-      {
         "id": "136121957",
         "title": "Staff Software Engineer",
         "company": "Esper",
         "url": "https://cleanjobdata.com/apply/136121957"
+      },
+      {
+        "id": "136271829",
+        "title": "Senior Software Engineer, Core Infrastructure",
+        "company": "Oracle",
+        "url": "https://cleanjobdata.com/apply/136271829"
       }
     ]
   }

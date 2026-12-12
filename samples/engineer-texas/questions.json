@@ -5,8 +5,8 @@
       "answer": "software"
     },
     {
-      "question": "Which city or area in Texas would you like to target?",
-      "answer": "austin"
+      "question": "Are you looking for positions across the entire state of Texas or a specific city like Austin or Houston?",
+      "answer": "Austin"
     }
   ],
   "note": "empty list = request was clear, no pause"
