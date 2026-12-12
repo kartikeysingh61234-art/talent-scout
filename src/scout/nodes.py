@@ -1,4 +1,4 @@
-"""Graph nodes and the routing functions used by conditional edges.
+﻿"""Graph nodes and the routing functions used by conditional edges.
 
 Convention: a node returns only the state keys it changes. Routers are pure functions of
 state (no LLM calls) so the control flow is deterministic and unit-testable.
@@ -348,7 +348,7 @@ def analyse_batch(payload: dict[str, Any]) -> dict[str, Any]:
     """Worker: extract skills + relevance for one batch. If the LLM fails or omits a posting,
     a keyword fallback fills in so the batch never poisons the run."""
     batch, idx = payload["batch"], payload["batch_idx"]
-    text = "\n\n".join(f"[id={p['id']}] {p['title']} | {p['company']}\n{p['description'][:900]}" for p in batch)
+    text = "\n\n".join(f"[id={p['id']}] {p['title']} | {p['company']}\n{_excerpt(p['description'])}" for p in batch)
     by_id: dict[str, dict[str, Any]] = {}
     note = f"batch {idx}: {len(batch)} postings analysed by LLM."
     try:
@@ -417,3 +417,19 @@ def write_brief(state: dict[str, Any]) -> dict[str, Any]:
         draft = brief_mod.template_draft(state, stats)
     b = brief_mod.finalize_brief(draft, {**state, "brief_notes": notes}, evidence, notes)
     return {"brief": b.model_dump(), "brief_markdown": brief_mod.render_markdown(b), "run_notes": ["write_brief: brief generated and verified."] + notes}
+
+def _excerpt(text: str, limit: int = 2200) -> str:
+    """Keep the start of a long posting plus the part after a requirements-style heading,
+    because skills usually live there, not in the company intro."""
+    import re
+
+    if len(text) <= limit:
+        return text
+    m = re.search(
+        r"(requirements?|qualifications?|what you.?ll (?:bring|need)|must[- ]have|key skills|technical skills|you have|about you)",
+        text[300:], re.I,
+    )
+    if not m:
+        return text[:limit]
+    start = 300 + m.start()
+    return text[:300] + " ... " + text[start : start + limit - 305]
