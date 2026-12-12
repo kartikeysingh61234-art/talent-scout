@@ -1,0 +1,224 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "Analysis of the Data Analyst market in Bangalore is based on 20 analysed postings from 18 unique employers. Pay is disclosed for few postings, and location search was country-wide due to API limitations.",
+  "insights": [
+    {
+      "dimension": "demand",
+      "finding": "There were 20 postings analysed for this role, with 75.0 percent of postings posted in the last 14 days.",
+      "postings_behind": 20,
+      "confidence": "Medium"
+    },
+    {
+      "dimension": "compensation",
+      "finding": "Only 0 percent of postings disclose pay, so salary figures are not available.",
+      "postings_behind": 0,
+      "confidence": "Low"
+    },
+    {
+      "dimension": "skills",
+      "finding": "Power BI and SQL are the top requested skills, each appearing in 25.0 percent of postings.",
+      "postings_behind": 20,
+      "confidence": "Medium"
+    },
+    {
+      "dimension": "competition",
+      "finding": "The top 5 employers account for a 0.35 share of postings across 18 unique employers.",
+      "postings_behind": 20,
+      "confidence": "Medium"
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": "Insufficient pay data to recommend a band",
+    "top_skills": [
+      "Power BI",
+      "SQL",
+      "Tableau",
+      "Python",
+      "Google Data Studio",
+      "Excel",
+      "Power Query",
+      "DAX"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "Inferred from demand volume and employer distribution across the analysed postings.",
+    "confidence": "Medium"
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "answers_given": [],
+    "postings_fetched": 25,
+    "postings_analysed": 20,
+    "searches_run": [
+      "search_jobs(max_days_old=30, pages=2, where='Bangalore', country='in', what='Data Analyst') -> 20 postings [country: IN (could not resolve 'Bangalore')]",
+      "search_jobs(max_days_old=30, where='Bangalore', what='Business Intelligence Analyst', country='in', pages=2) -> 9 postings [country: IN (could not resolve 'Bangalore')]",
+      "search_jobs(max_days_old=30, pages=2, country='in', where='Bangalore', what='Data Analytics Specialist') -> 0 postings [country: IN (could not resolve 'Bangalore')]"
+    ],
+    "assumptions": [
+      "Location 'Bangalore' could not be resolved to a city or state by the jobs API, so that search was country-wide."
+    ]
+  },
+  "evidence": {
+    "stats": {
+      "n_fetched": 25,
+      "n_analysed": 20,
+      "n_dropped_offtopic": 5,
+      "n_extraction_fallback": 0,
+      "demand": {
+        "n_postings": 20,
+        "unique_employers": 18,
+        "top_employers": [
+          {
+            "employer": "Training Basket",
+            "postings": 2
+          },
+          {
+            "employer": "Fedex",
+            "postings": 2
+          },
+          {
+            "employer": "Cisco",
+            "postings": 1
+          },
+          {
+            "employer": "Capco",
+            "postings": 1
+          },
+          {
+            "employer": "ICG Medical",
+            "postings": 1
+          }
+        ],
+        "top5_employer_share": 0.35,
+        "median_age_days": 6.7,
+        "share_posted_last_14d": 0.75,
+        "age_known_for": 20
+      },
+      "salary": {
+        "currency": "INR",
+        "period": "year",
+        "n_postings": 20,
+        "disclosure_share": 0.0,
+        "predicted_share": 0.0,
+        "disclosed": {
+          "n": 0
+        },
+        "including_predicted": {
+          "n": 0
+        },
+        "converted_from_hourly": 0,
+        "other_currency_excluded": 0
+      },
+      "skills": {
+        "n_postings": 20,
+        "top": [
+          {
+            "skill": "Power BI",
+            "postings": 5,
+            "share": 0.25
+          },
+          {
+            "skill": "SQL",
+            "postings": 5,
+            "share": 0.25
+          },
+          {
+            "skill": "Tableau",
+            "postings": 2,
+            "share": 0.1
+          },
+          {
+            "skill": "Python",
+            "postings": 1,
+            "share": 0.05
+          },
+          {
+            "skill": "Google Data Studio",
+            "postings": 1,
+            "share": 0.05
+          },
+          {
+            "skill": "Excel",
+            "postings": 1,
+            "share": 0.05
+          },
+          {
+            "skill": "Power Query",
+            "postings": 1,
+            "share": 0.05
+          },
+          {
+            "skill": "DAX",
+            "postings": 1,
+            "share": 0.05
+          }
+        ]
+      }
+    },
+    "sample_postings": [
+      {
+        "id": "136272972",
+        "title": "Data Analyst",
+        "company": "Cisco",
+        "url": "https://cleanjobdata.com/apply/136272972"
+      },
+      {
+        "id": "136267986",
+        "title": "Data Analyst",
+        "company": "Capco",
+        "url": "https://cleanjobdata.com/apply/136267986"
+      },
+      {
+        "id": "135209312",
+        "title": "Data Analyst",
+        "company": "ICG Medical",
+        "url": "https://cleanjobdata.com/apply/135209312"
+      },
+      {
+        "id": "135094217",
+        "title": "Data Analyst",
+        "company": "NMIMS",
+        "url": "https://cleanjobdata.com/apply/135094217"
+      },
+      {
+        "id": "134118511",
+        "title": "Data Analyst",
+        "company": "Danaher",
+        "url": "https://cleanjobdata.com/apply/134118511"
+      },
+      {
+        "id": "132623884",
+        "title": "Data Analyst",
+        "company": "Global Education Group",
+        "url": "https://cleanjobdata.com/apply/132623884"
+      },
+      {
+        "id": "132456575",
+        "title": "Data Analyst",
+        "company": "Mdlz",
+        "url": "https://cleanjobdata.com/apply/132456575"
+      },
+      {
+        "id": "131824629",
+        "title": "DATA ANALYST",
+        "company": "Training Basket",
+        "url": "https://cleanjobdata.com/apply/131824629"
+      },
+      {
+        "id": "131420325",
+        "title": "Data Analyst",
+        "company": "Lbg",
+        "url": "https://cleanjobdata.com/apply/131420325"
+      },
+      {
+        "id": "130449613",
+        "title": "Data Analyst",
+        "company": "Smiths Group",
+        "url": "https://cleanjobdata.com/apply/130449613"
+      }
+    ]
+  }
+}

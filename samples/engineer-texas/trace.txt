@@ -1,0 +1,9 @@
+intake: Request is ambiguous; will ask 2 question(s).
+clarify round 1: 2 question(s) answered; request is now clear.
+plan: titles=['Software Engineer', 'Software Developer', 'Full Stack Engineer', 'Back End Developer'] where='Austin, Texas' days=30
+approve_plan: plan approved unchanged by user.
+fetch: +43 raw, 35 unique after dedupe, 31 title-relevant.
+prepare_analysis: 31 postings selected for analysis.
+batch 0: 31 postings analysed by LLM.
+aggregate: 31 relevant postings after LLM relevance check (0 dropped as off-topic).
+write_brief: brief generated and verified.

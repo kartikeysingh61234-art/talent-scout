@@ -1,0 +1,278 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin, Texas",
+  "summary": "The talent market for Software Engineer in Austin, Texas shows active hiring with 31 analysed postings across 20 unique employers. Pay is disclosed for few postings at only 29 percent, and Java emerges as the top requested skill.",
+  "insights": [
+    {
+      "dimension": "demand",
+      "finding": "Analysis is based on 31 postings from 20 unique employers with 74.2 percent posted in the last 14 days.",
+      "postings_behind": 31,
+      "confidence": "High"
+    },
+    {
+      "dimension": "compensation",
+      "finding": "Pay is disclosed for few postings with only 9 out of 31 postings providing salary data.",
+      "postings_behind": 9,
+      "confidence": "Low"
+    },
+    {
+      "dimension": "skills",
+      "finding": "Java is the most requested skill, appearing in 3 of the 31 analysed postings.",
+      "postings_behind": 31,
+      "confidence": "High"
+    },
+    {
+      "dimension": "competition",
+      "finding": "The top 5 employers account for a share of 0.452 of the total postings.",
+      "postings_behind": 31,
+      "confidence": "High"
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Software Engineer",
+    "salary_band": "USD 142,500 – 217,000 per year (median 167,500; 9 postings with disclosed pay)",
+    "top_skills": [
+      "Java",
+      "Ruby",
+      "Spinnaker",
+      "Kubernetes",
+      "Python",
+      "Docker",
+      "Groovy",
+      "AWS"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "Inferred from postings due to moderate demand volume and employer concentration where top employers hold a 0.452 share.",
+    "confidence": "High"
+  },
+  "run_notes": {
+    "questions_asked": [
+      "Which kind of engineer: software, civil, mechanical, electrical, or another discipline?",
+      "Which city or area in Texas would you like to target?"
+    ],
+    "answers_given": [
+      "software",
+      "austin"
+    ],
+    "postings_fetched": 35,
+    "postings_analysed": 31,
+    "searches_run": [
+      "search_jobs(max_days_old=30, pages=2, country='us', where='Austin, Texas', what='Software Engineer') -> 20 postings [city: Austin, Texas, United States]",
+      "search_jobs(where='Austin, Texas', pages=2, what='Software Developer', max_days_old=30, country='us') -> 20 postings [city: Austin, Texas, United States]",
+      "search_jobs(country='us', max_days_old=30, pages=2, where='Austin, Texas', what='Full Stack Engineer') -> 3 postings [city: Austin, Texas, United States]",
+      "search_jobs(country='us', pages=2, what='Back End Developer', max_days_old=30, where='Austin, Texas') -> 0 postings [city: Austin, Texas, United States]"
+    ],
+    "assumptions": []
+  },
+  "evidence": {
+    "stats": {
+      "n_fetched": 35,
+      "n_analysed": 31,
+      "n_dropped_offtopic": 0,
+      "n_extraction_fallback": 0,
+      "demand": {
+        "n_postings": 31,
+        "unique_employers": 20,
+        "top_employers": [
+          {
+            "employer": "Paypal",
+            "postings": 4
+          },
+          {
+            "employer": "Oracle",
+            "postings": 3
+          },
+          {
+            "employer": "Oracle Corporation",
+            "postings": 3
+          },
+          {
+            "employer": "Q2ebanking",
+            "postings": 2
+          },
+          {
+            "employer": "webAI",
+            "postings": 2
+          }
+        ],
+        "top5_employer_share": 0.452,
+        "median_age_days": 5.3,
+        "share_posted_last_14d": 0.742,
+        "age_known_for": 31
+      },
+      "salary": {
+        "currency": "USD",
+        "period": "year",
+        "n_postings": 31,
+        "disclosure_share": 0.29,
+        "predicted_share": 0.0,
+        "disclosed": {
+          "n": 9,
+          "median": 167500,
+          "p25": 142500,
+          "p75": 217000,
+          "min": 115500,
+          "max": 221250,
+          "relative_spread": 0.445,
+          "outliers_dropped": 0
+        },
+        "including_predicted": {
+          "n": 9,
+          "median": 167500,
+          "p25": 142500,
+          "p75": 217000,
+          "min": 115500,
+          "max": 221250,
+          "relative_spread": 0.445,
+          "outliers_dropped": 0
+        },
+        "converted_from_hourly": 0,
+        "other_currency_excluded": 0
+      },
+      "skills": {
+        "n_postings": 31,
+        "top": [
+          {
+            "skill": "Java",
+            "postings": 3,
+            "share": 0.097
+          },
+          {
+            "skill": "Ruby",
+            "postings": 2,
+            "share": 0.065
+          },
+          {
+            "skill": "Spinnaker",
+            "postings": 2,
+            "share": 0.065
+          },
+          {
+            "skill": "Kubernetes",
+            "postings": 2,
+            "share": 0.065
+          },
+          {
+            "skill": "Python",
+            "postings": 2,
+            "share": 0.065
+          },
+          {
+            "skill": "Docker",
+            "postings": 2,
+            "share": 0.065
+          },
+          {
+            "skill": "Groovy",
+            "postings": 2,
+            "share": 0.065
+          },
+          {
+            "skill": "AWS",
+            "postings": 2,
+            "share": 0.065
+          },
+          {
+            "skill": "Azure",
+            "postings": 2,
+            "share": 0.065
+          },
+          {
+            "skill": "GCP",
+            "postings": 2,
+            "share": 0.065
+          },
+          {
+            "skill": "HTTP",
+            "postings": 2,
+            "share": 0.065
+          },
+          {
+            "skill": "REST API",
+            "postings": 2,
+            "share": 0.065
+          },
+          {
+            "skill": "C++",
+            "postings": 2,
+            "share": 0.065
+          },
+          {
+            "skill": "APIs",
+            "postings": 1,
+            "share": 0.032
+          },
+          {
+            "skill": "Android",
+            "postings": 1,
+            "share": 0.032
+          }
+        ]
+      }
+    },
+    "sample_postings": [
+      {
+        "id": "115883987",
+        "title": "Software Engineer",
+        "company": "Emerson",
+        "url": "https://cleanjobdata.com/apply/115883987"
+      },
+      {
+        "id": "134939820",
+        "title": "Software Engineer",
+        "company": "Paypal",
+        "url": "https://cleanjobdata.com/apply/134939820"
+      },
+      {
+        "id": "132722579",
+        "title": "Software Engineer",
+        "company": "Q2ebanking",
+        "url": "https://cleanjobdata.com/apply/132722579"
+      },
+      {
+        "id": "132199083",
+        "title": "Software Engineer",
+        "company": "Method Financial",
+        "url": "https://cleanjobdata.com/apply/132199083"
+      },
+      {
+        "id": "128236636",
+        "title": "Software Engineer",
+        "company": "Vestwell",
+        "url": "https://cleanjobdata.com/apply/128236636"
+      },
+      {
+        "id": "128420533",
+        "title": "Software Engineer",
+        "company": "webAI",
+        "url": "https://cleanjobdata.com/apply/128420533"
+      },
+      {
+        "id": "127312192",
+        "title": "Software Engineer",
+        "company": "Kestra",
+        "url": "https://cleanjobdata.com/apply/127312192"
+      },
+      {
+        "id": "127621932",
+        "title": "Software Engineer",
+        "company": "Kestra Financial",
+        "url": "https://cleanjobdata.com/apply/127621932"
+      },
+      {
+        "id": "123152088",
+        "title": "Software Engineer",
+        "company": "Sustainment",
+        "url": "https://cleanjobdata.com/apply/123152088"
+      },
+      {
+        "id": "136121957",
+        "title": "Staff Software Engineer",
+        "company": "Esper",
+        "url": "https://cleanjobdata.com/apply/136121957"
+      }
+    ]
+  }
+}

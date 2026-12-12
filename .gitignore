@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+*.egg-info/
+.DS_Store
+# Never commit the assessment brief
+*Assessment*.pdf
+docs/INTERVIEW_PREP.md
+Joveo_*.pdf
