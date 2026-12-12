@@ -18,6 +18,12 @@ from ..http import get_json
 from .base import SearchResult, num, strip_html
 
 BASE = "https://api.cleanjobdata.com"
+# Common older/alternate place names -> the official names job databases usually use.
+PLACE_ALIASES: dict[str, list[str]] = {
+    "bangalore": ["Bengaluru"], "bombay": ["Mumbai"], "calcutta": ["Kolkata"], "madras": ["Chennai"],
+    "gurgaon": ["Gurugram"], "poona": ["Pune"], "cochin": ["Kochi"], "trivandrum": ["Thiruvananthapuram"],
+    "mysore": ["Mysuru"], "baroda": ["Vadodara"], "new delhi": ["Delhi"], "nyc": ["New York"], "sf": ["San Francisco"],
+}
 _GEO_CACHE: dict[tuple[str, str], tuple[dict[str, Any], str, bool]] = {}
 
 
@@ -64,7 +70,11 @@ class CleanJobDataProvider:
         key = (where.lower(), iso)
         if key in _GEO_CACHE:
             return _GEO_CACHE[key]
-        queries = [where] + ([where.split(",")[0].strip()] if "," in where else [])
+        first = where.split(",")[0].strip()
+        queries = [where]
+        for name in [first, *PLACE_ALIASES.get(first.lower(), [])]:
+            if name and name not in queries:
+                queries.append(name)
         for q in queries:
             results = get_json(f"{BASE}/geo/suggest", {"q": q, "kinds": "city,state", "limit": 10}, self._headers())
             if not isinstance(results, list):

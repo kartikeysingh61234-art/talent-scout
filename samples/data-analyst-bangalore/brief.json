@@ -1,11 +1,11 @@
 {
   "role": "Data Analyst",
   "location": "Bangalore",
-  "summary": "Analysis of the Data Analyst market in Bangalore is based on 20 analysed postings from 18 unique employers. Pay is disclosed for few postings, and location search was country-wide due to API limitations.",
+  "summary": "Based on 20 analyzed job postings for Data Analyst in Bangalore, the market shows active hiring with 80 percent of roles posted in the last 14 days and 18 unique employers. Pay is currently not disclosed in any of the analyzed postings, so salary figures cannot be determined. Top required skills include SQL and AI.",
   "insights": [
     {
       "dimension": "demand",
-      "finding": "There were 20 postings analysed for this role, with 75.0 percent of postings posted in the last 14 days.",
+      "finding": "Out of 20 analyzed postings, 80 percent were posted in the last 14 days.",
       "postings_behind": 20,
       "confidence": "Medium"
     },
@@ -17,13 +17,13 @@
     },
     {
       "dimension": "skills",
-      "finding": "Power BI and SQL are the top requested skills, each appearing in 25.0 percent of postings.",
+      "finding": "SQL and AI are the most requested skills, each appearing in 4 out of 20 postings.",
       "postings_behind": 20,
       "confidence": "Medium"
     },
     {
       "dimension": "competition",
-      "finding": "The top 5 employers account for a 0.35 share of postings across 18 unique employers.",
+      "finding": "There are 18 unique employers across 20 postings, with a top 5 employer share of 0.35.",
       "postings_behind": 20,
       "confidence": "Medium"
     }
@@ -32,51 +32,49 @@
     "suggested_title": "Data Analyst",
     "salary_band": "Insufficient pay data to recommend a band",
     "top_skills": [
-      "Power BI",
       "SQL",
-      "Tableau",
-      "Python",
-      "Google Data Studio",
-      "Excel",
+      "AI",
+      "Power BI",
+      "DAX",
       "Power Query",
-      "DAX"
+      "ERP",
+      "CRM",
+      "Tableau"
     ]
   },
   "hiring_outlook": {
     "rating": "Competitive",
-    "reason": "Inferred from demand volume and employer distribution across the analysed postings.",
+    "reason": "Inferred from 20 postings showing active recent demand distributed across 18 unique employers with no pay disclosed.",
     "confidence": "Medium"
   },
   "run_notes": {
     "questions_asked": [],
     "answers_given": [],
-    "postings_fetched": 25,
+    "postings_fetched": 20,
     "postings_analysed": 20,
     "searches_run": [
-      "search_jobs(max_days_old=30, pages=2, where='Bangalore', country='in', what='Data Analyst') -> 20 postings [country: IN (could not resolve 'Bangalore')]",
-      "search_jobs(max_days_old=30, where='Bangalore', what='Business Intelligence Analyst', country='in', pages=2) -> 9 postings [country: IN (could not resolve 'Bangalore')]",
-      "search_jobs(max_days_old=30, pages=2, country='in', where='Bangalore', what='Data Analytics Specialist') -> 0 postings [country: IN (could not resolve 'Bangalore')]"
+      "search_jobs(where='Bangalore', pages=2, country='in', what='Data Analyst', max_days_old=30) -> 20 postings [city: Bengaluru, Karnataka, India]",
+      "search_jobs(what='Business Intelligence Analyst', max_days_old=30, where='Bangalore', pages=2, country='in') -> 0 postings [city: Bengaluru, Karnataka, India]",
+      "search_jobs(max_days_old=30, where='Bangalore', what='Data Analytics Specialist', pages=2, country='in') -> 0 postings [city: Bengaluru, Karnataka, India]"
     ],
-    "assumptions": [
-      "Location 'Bangalore' could not be resolved to a city or state by the jobs API, so that search was country-wide."
-    ]
+    "assumptions": []
   },
   "evidence": {
     "stats": {
-      "n_fetched": 25,
+      "n_fetched": 20,
       "n_analysed": 20,
-      "n_dropped_offtopic": 5,
+      "n_dropped_offtopic": 0,
       "n_extraction_fallback": 0,
       "demand": {
         "n_postings": 20,
         "unique_employers": 18,
         "top_employers": [
           {
-            "employer": "Training Basket",
+            "employer": "Smiths Group",
             "postings": 2
           },
           {
-            "employer": "Fedex",
+            "employer": "Eurofins",
             "postings": 2
           },
           {
@@ -88,13 +86,13 @@
             "postings": 1
           },
           {
-            "employer": "ICG Medical",
+            "employer": "Danaher",
             "postings": 1
           }
         ],
         "top5_employer_share": 0.35,
-        "median_age_days": 6.7,
-        "share_posted_last_14d": 0.75,
+        "median_age_days": 5.4,
+        "share_posted_last_14d": 0.8,
         "age_known_for": 20
       },
       "salary": {
@@ -116,34 +114,24 @@
         "n_postings": 20,
         "top": [
           {
-            "skill": "Power BI",
-            "postings": 5,
-            "share": 0.25
-          },
-          {
             "skill": "SQL",
-            "postings": 5,
-            "share": 0.25
+            "postings": 4,
+            "share": 0.2
           },
           {
-            "skill": "Tableau",
+            "skill": "AI",
+            "postings": 4,
+            "share": 0.2
+          },
+          {
+            "skill": "Power BI",
+            "postings": 3,
+            "share": 0.15
+          },
+          {
+            "skill": "DAX",
             "postings": 2,
             "share": 0.1
-          },
-          {
-            "skill": "Python",
-            "postings": 1,
-            "share": 0.05
-          },
-          {
-            "skill": "Google Data Studio",
-            "postings": 1,
-            "share": 0.05
-          },
-          {
-            "skill": "Excel",
-            "postings": 1,
-            "share": 0.05
           },
           {
             "skill": "Power Query",
@@ -151,7 +139,17 @@
             "share": 0.05
           },
           {
-            "skill": "DAX",
+            "skill": "ERP",
+            "postings": 1,
+            "share": 0.05
+          },
+          {
+            "skill": "CRM",
+            "postings": 1,
+            "share": 0.05
+          },
+          {
+            "skill": "Tableau",
             "postings": 1,
             "share": 0.05
           }
@@ -172,52 +170,52 @@
         "url": "https://cleanjobdata.com/apply/136267986"
       },
       {
-        "id": "135209312",
-        "title": "Data Analyst",
-        "company": "ICG Medical",
-        "url": "https://cleanjobdata.com/apply/135209312"
-      },
-      {
-        "id": "135094217",
-        "title": "Data Analyst",
-        "company": "NMIMS",
-        "url": "https://cleanjobdata.com/apply/135094217"
-      },
-      {
         "id": "134118511",
         "title": "Data Analyst",
         "company": "Danaher",
         "url": "https://cleanjobdata.com/apply/134118511"
       },
       {
-        "id": "132623884",
-        "title": "Data Analyst",
-        "company": "Global Education Group",
-        "url": "https://cleanjobdata.com/apply/132623884"
-      },
-      {
-        "id": "132456575",
-        "title": "Data Analyst",
-        "company": "Mdlz",
-        "url": "https://cleanjobdata.com/apply/132456575"
-      },
-      {
-        "id": "131824629",
-        "title": "DATA ANALYST",
-        "company": "Training Basket",
-        "url": "https://cleanjobdata.com/apply/131824629"
-      },
-      {
-        "id": "131420325",
-        "title": "Data Analyst",
-        "company": "Lbg",
-        "url": "https://cleanjobdata.com/apply/131420325"
-      },
-      {
         "id": "130449613",
         "title": "Data Analyst",
         "company": "Smiths Group",
         "url": "https://cleanjobdata.com/apply/130449613"
+      },
+      {
+        "id": "124757451",
+        "title": "Data Analyst",
+        "company": "Eurofins",
+        "url": "https://cleanjobdata.com/apply/124757451"
+      },
+      {
+        "id": "122532499",
+        "title": "Sr. Data Analyst",
+        "company": "Stanley Black & Decker",
+        "url": "https://cleanjobdata.com/apply/122532499"
+      },
+      {
+        "id": "135093453",
+        "title": "Senior Data Analyst",
+        "company": "Smiths Group",
+        "url": "https://cleanjobdata.com/apply/135093453"
+      },
+      {
+        "id": "135195593",
+        "title": "Senior Data Analyst",
+        "company": "Wasatchproperty",
+        "url": "https://cleanjobdata.com/apply/135195593"
+      },
+      {
+        "id": "134169438",
+        "title": "Staff Data Analyst",
+        "company": "Truecaller",
+        "url": "https://cleanjobdata.com/apply/134169438"
+      },
+      {
+        "id": "134776917",
+        "title": "Data Analyst II",
+        "company": "Fedex",
+        "url": "https://cleanjobdata.com/apply/134776917"
       }
     ]
   }
